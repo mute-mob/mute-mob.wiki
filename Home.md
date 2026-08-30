@@ -6,3 +6,5 @@ Welcome to the mute-mob wiki!
 
 <img width="200" height="200" alt="STRANGE ICON" src="https://github.com/user-attachments/assets/b0ba7acf-3836-4d31-a8b0-98b7149ac6ea" />
 
+
+<img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/6a0e8168-2584-429c-a5e6-b7f119564823" />
